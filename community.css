@@ -1,0 +1,80 @@
+.community-page-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:18px}.community-page-intro .btn{flex:none}.community-composer{margin:-3px 0 24px;padding:20px}.community-composer .panel-heading p{margin:5px 0 0;color:#8390a6;font-size:9px}.community-form-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.community-form-grid label{display:grid;gap:6px;color:#5e6d89;font-size:9px;font-weight:800}.community-form-grid input,.community-form-grid select,.community-form-grid textarea{width:100%;padding:10px;border:1px solid #e2e8f1;border-radius:9px;outline:none;background:#fff;color:#273957;font-size:10px}.community-form-grid input,.community-form-grid select{height:40px}.community-form-grid textarea{resize:vertical}.community-form-grid input:focus,.community-form-grid select:focus,.community-form-grid textarea:focus{border-color:#88aef2;box-shadow:0 0 0 3px #1559da10}.community-wide{grid-column:1/-1}.community-composer form>.btn{margin-top:9px}.community-feed-section{margin-top:22px}.community-feed-section>.panel-heading{margin-bottom:12px}.community-post-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.community-post-card{min-width:0;padding:16px 17px 12px;border:1px solid #e4eaf3;border-radius:16px;background:#fff;box-shadow:0 7px 20px #1738650d;transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease}.community-post-card:hover{border-color:#c7d8f4;box-shadow:0 13px 26px #17386516;transform:translateY(-2px)}.community-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:11px;border-bottom:1px solid #eef2f7}.community-post-author{display:flex;align-items:center;gap:8px;min-width:0}.community-author-avatar{width:30px;height:30px;display:grid;place-items:center;overflow:hidden;flex:none;border:1px solid #d9e4f6;border-radius:10px;background:#edf4ff;box-shadow:0 3px 8px #0d51cd1c;color:#1457c9;font:800 10px 'Manrope',sans-serif}.community-author-avatar img{width:100%;height:100%;object-fit:cover}.community-author-copy{display:grid;gap:3px;min-width:0}.community-author-copy b{overflow:hidden;color:#263b5d;font:800 10px 'Manrope',sans-serif;text-overflow:ellipsis;white-space:nowrap}.community-author-copy small{color:#93a0b3;font-size:7px}.community-post-badge{flex:none;padding:5px 8px;border-radius:7px;background:#f0f5ff;color:#255fc2;font-size:7px;font-weight:800}.community-card-main{padding:13px 0 10px}.community-post-type{color:#2b66c5;font-size:7px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.community-post-card h3{margin:5px 0 7px;color:#142a50;font:800 17px/1.22 'Manrope',sans-serif;letter-spacing:-.35px}.community-post-description{display:-webkit-box;overflow:hidden;margin:0;color:#60718d;font-size:10px;line-height:1.5;-webkit-box-orient:vertical;-webkit-line-clamp:3}.community-post-meta{display:flex;flex-wrap:wrap;gap:5px 12px;margin-top:11px;color:#77869f;font-size:8px}.community-post-meta span{overflow:hidden;max-width:100%;text-overflow:ellipsis;white-space:nowrap}.community-contact-row{display:flex;gap:7px;padding:9px 0;border-top:1px solid #eef2f7;border-bottom:1px solid #eef2f7}.community-contact-link{display:flex;align-items:center;gap:7px;min-width:0;flex:1;padding:6px 8px;border-radius:9px;text-decoration:none;transition:background .18s ease,transform .18s ease}.community-contact-link>span{display:grid;gap:2px;min-width:0}.community-contact-link b{font-size:9px}.community-contact-link small{overflow:hidden;font-size:7px;text-overflow:ellipsis;white-space:nowrap}.community-contact-icon{width:22px;height:22px;flex:none;fill:currentColor}.community-contact-link.whatsapp{color:#098c53;background:#f0fbf5}.community-contact-link.whatsapp:hover{background:#e2f7eb;transform:translateY(-1px)}.community-contact-link.whatsapp .community-contact-icon{filter:drop-shadow(1px 2px 0 #83cba7)}.community-contact-link.phone{color:#245bb4;background:#f3f7ff}.community-contact-link.phone:hover{background:#e8f0ff;transform:translateY(-1px)}.community-post-stats{display:flex;align-items:center;gap:13px;padding:9px 1px 0;color:#8b98aa;font-size:7px}.community-post-stats span:last-child{margin-left:auto}.community-like-button{display:inline-flex;align-items:center;gap:4px;padding:0;border:0;background:transparent;color:#7b899d;font-size:8px;font-weight:800;cursor:pointer}.community-like-button b{font-weight:800}.community-like-button.liked{color:#e34e66}.community-comments{display:grid;gap:5px;padding-top:9px}.community-comment{color:#596b88;font-size:8px;line-height:1.4}.community-comment b{color:#263c60}.community-comment-form{display:flex;gap:5px;margin-top:3px}.community-comment-form input{min-width:0;flex:1;height:29px;padding:0 8px;border:1px solid #e0e7f0;border-radius:7px;font-size:8px;outline:0}.community-comment-form input:focus{border-color:#96b4e8;box-shadow:0 0 0 3px #1559da0d}.community-comment-form button{padding:0 9px;border:0;border-radius:7px;background:#edf3ff;color:#1758c8;font-size:7px;font-weight:800}.community-empty{grid-column:1/-1}.publication-guides{margin-top:28px}.publication-guides .publication-intro-card:first-child{margin-bottom:12px}@media(max-width:900px){.community-post-list{grid-template-columns:1fr}.community-form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.community-page-intro{align-items:flex-start;flex-direction:column}.community-page-intro .btn{width:100%}.community-form-grid{grid-template-columns:1fr}.community-wide{grid-column:auto}.community-post-card{padding:13px 13px 10px;border-radius:13px}.community-card-top{padding-bottom:9px}.community-author-avatar{width:27px;height:27px;border-radius:8px}.community-author-copy b{font-size:9px}.community-author-copy small{font-size:6px}.community-post-badge{padding:4px 6px;font-size:6px}.community-card-main{padding:10px 0 8px}.community-post-card h3{font-size:15px;margin:4px 0 5px}.community-post-description{font-size:9px;line-height:1.4;-webkit-line-clamp:2}.community-post-meta{margin-top:8px;font-size:7px;gap:4px 9px}.community-contact-row{gap:5px;padding:7px 0}.community-contact-link{gap:5px;padding:5px 6px}.community-contact-icon{width:19px;height:19px}.community-contact-link b{font-size:8px}.community-contact-link small{font-size:6px}.community-post-stats{gap:9px;padding-top:7px;font-size:6px}.community-like-button{font-size:7px}.community-comment-form input{height:27px;font-size:7px}.community-comment-form button{font-size:6px;padding:0 7px}}
+
+/* Interacções sociais compactas para o markup actual. */
+.community-post-card{overflow:hidden}.community-post-card .community-post-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0 -17px;padding:10px 8px 11px;border-top:1px solid #dfe7f2;color:#17366e;font-size:10px}.community-social-action{display:flex;align-items:center;justify-content:center;gap:4px;min-width:0;padding:0 5px;border:0;border-right:1px solid #b9ccee;background:transparent;color:#17366e;font-size:10px;font-weight:700;cursor:pointer}.community-social-action:last-child{border-right:0}.community-social-action b{font-weight:700}.community-social-icon{width:21px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.community-social-action[data-community-like] .community-social-icon{fill:currentColor;stroke:currentColor}.community-social-action:hover{color:#075ed8}.community-like-button.liked,.community-save-button.saved{color:#0b63e6}.community-verified-badge{width:14px;height:14px;display:inline-block;object-fit:contain;vertical-align:-3px;margin-left:2px}.community-context-icon{width:12px;height:12px;display:inline-block;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-2px}.community-more-button{width:38px;height:29px;border:0;border-radius:16px;background:#eaf2ff;color:#173a80;font-size:15px;letter-spacing:2px;line-height:1;cursor:pointer}.community-comments{padding-top:9px}.community-post-description{white-space:pre-wrap}
+
+/* Cartão institucional ADM: mantém a mesma escala compacta, com identidade própria. */
+.community-admin-post .community-admin-avatar{border-color:#1268dc;background:#eef5ff}.community-admin-post .community-admin-avatar img{object-fit:contain;padding:2px}.community-admin-post .community-author-copy b{font-size:15px}.community-admin-post .community-author-copy small{font-size:10px;gap:5px}.community-admin-post .community-admin-role{display:inline-flex;align-items:center;gap:3px;padding:3px 6px;border-radius:7px;background:#e8f1ff;color:#1262d2;font-weight:800}.community-admin-post .community-admin-banner{display:block;width:100%;height:auto;margin-top:14px;border-radius:12px;box-shadow:0 7px 16px #0a44941c}.community-admin-post .community-post-summary{display:flex;align-items:center;gap:12px;padding:0 0 11px;color:#27457d;font-size:12px}.community-admin-post .community-post-summary span{display:inline-flex;align-items:center;gap:5px}.community-admin-post .community-post-summary .community-social-icon{width:19px;height:19px;color:#1769df}.community-admin-post .community-post-stats{margin:0 -17px;font-size:10px}
+@media(max-width:620px){.community-post-card .community-post-stats{margin:0 -13px;padding:9px 5px 10px;font-size:8px}.community-social-action{gap:3px;padding:0 2px;font-size:8px}.community-social-icon{width:18px;height:18px}.community-more-button{width:34px;height:27px;font-size:13px}.community-verified-badge{width:12px;height:12px}.community-context-icon{width:10px;height:10px}.community-admin-post .community-author-copy b{font-size:12px}.community-admin-post .community-author-copy small{font-size:8px}.community-admin-post .community-admin-banner{margin-top:11px;border-radius:10px}.community-admin-post .community-post-summary{gap:8px;padding-bottom:9px;font-size:9px}.community-admin-post .community-post-summary .community-social-icon{width:15px;height:15px}}
+
+/* Remove apenas as contagens duplicadas acima das acções no cartão da comunidade/admin. */
+.community-admin-post .community-post-summary{display:none}
+
+
+.community-imported-post{border-color:#f0d8dc;background:linear-gradient(180deg,#fff 0%,#fffafa 100%)}
+.community-imported-post .community-card-main{display:flex;flex-direction:column}
+.community-imported-post .community-post-description{order:3;color:#26344c;font-size:13px;line-height:1.62;font-weight:600;-webkit-line-clamp:unset}
+.community-imported-post .community-import-image{order:1;margin:0 0 14px;max-height:260px;object-fit:cover}
+.community-imported-post .community-import-title{order:2;margin:0 0 8px;color:#bd2035;font-size:18px;line-height:1.25;font-weight:900;letter-spacing:-.2px}
+.community-imported-post .community-import-meta{order:4;display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:13px;padding-top:11px;border-top:1px solid #f0dfe2;color:#6d7180;font-size:10px;line-height:1.45}
+.community-imported-post .community-import-meta b{color:#c32639;font-weight:800}
+.community-imported-post .community-import-meta a{color:#c32639;font-weight:800;text-decoration:none}
+.community-imported-post .community-import-meta a:hover{text-decoration:underline}
+.community-imported-post .community-admin-role{background:#fff0f1;color:#c32639}
+.community-imported-post .community-author-copy b{color:#a7192d}
+.community-import-panel{margin:-3px 0 24px}
+.community-import-panel .smart-import-format-help{margin-top:12px}
+@media(max-width:620px){.community-imported-post .community-post-description{font-size:11px;line-height:1.55}.community-imported-post .community-import-title{font-size:15px}.community-imported-post .community-import-image{max-height:210px;margin-bottom:10px}.community-imported-post .community-import-meta{font-size:8px}}
+
+
+/* Glass finish da comunidade — cartões de acção e barras sociais. */
+.community-composer,
+.community-post-card,
+.community-post-stats,
+.community-more-button,
+.community-contact-link,
+.community-comment-form input,
+.community-comment-form button {
+  background-clip: padding-box;
+  backdrop-filter: blur(12px) saturate(130%);
+  -webkit-backdrop-filter: blur(12px) saturate(130%);
+}
+
+.community-composer,
+.community-post-card {
+  background: rgba(255,255,255,.72);
+  border-color: rgba(218,227,241,.82);
+  box-shadow: 0 10px 25px rgba(23,56,101,.08), inset 0 1px rgba(255,255,255,.85);
+}
+
+.community-post-stats {
+  background: rgba(239,245,255,.58);
+  border-top-color: rgba(191,207,232,.72);
+}
+
+.community-social-action,
+.community-like-button,
+.community-comment-form button,
+.community-more-button {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.community-social-action::before,
+.community-more-button::before,
+.community-comment-form button::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255,255,255,.35), transparent 48%);
+  pointer-events: none;
+}
+
+.community-social-action:hover { background: rgba(255,255,255,.42); }
+.community-more-button { background: rgba(234,242,255,.75); border: 1px solid rgba(197,215,243,.84); box-shadow: inset 0 1px rgba(255,255,255,.8); }
+.community-contact-link.whatsapp { background: rgba(240,251,245,.72); border: 1px solid rgba(205,238,219,.72); }
+.community-contact-link.phone { background: rgba(243,247,255,.72); border: 1px solid rgba(209,222,246,.72); }
+.community-comment-form input { background: rgba(255,255,255,.78); border-color: rgba(214,225,239,.84); box-shadow: inset 0 1px rgba(255,255,255,.9); }
+.community-comment-form button { background: rgba(237,243,255,.82); border: 1px solid rgba(204,218,243,.78); box-shadow: inset 0 1px rgba(255,255,255,.8); }

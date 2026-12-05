@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "PULSO — Oportunidades em movimento",
+  "short_name": "PULSO",
+  "description": "Empregos, bolsas, concursos, estágios e formação em Angola, com fontes e contexto.",
+  "lang": "pt-AO",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#061a38",
+  "theme_color": "#061a38",
+  "categories": ["education", "business", "productivity"],
+  "icons": [
+    {
+      "src": "./assets/pwa-icon-192-v2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/pwa-icon-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
