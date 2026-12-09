@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:46:19.411114+00:00",
+  "generated_at": "2026-12-09T20:49:54.953387+00:00",
   "items": [
     {
       "id": "auto-4db8075d747041934036",
@@ -63,6 +63,11 @@
       "error": "[Errno 104] Connection reset by peer"
     },
     {
+      "source_id": "jornal-de-angola",
+      "url": "https://jornaldeangola.ao/noticias/3/sociedade",
+      "error": "The read operation timed out"
+    },
+    {
       "source_id": "us-embassy-luanda",
       "url": "https://ao.usembassy.gov/pt/job-opportunities-pt/",
       "error": "HTTP Error 403: Forbidden"
@@ -76,11 +81,6 @@
       "source_id": "us-embassy-luanda",
       "url": "https://ao.usembassy.gov/feed/",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source_id": "universidades-ao",
-      "url": "https://universidades.ao/eventos/",
-      "error": "<urlopen error timed out>"
     }
   ]
 }
