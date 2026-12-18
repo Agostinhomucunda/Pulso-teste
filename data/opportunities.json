@@ -1,5 +1,72 @@
 {
-  "generated_at": "2026-12-18T12:38:19.139160+00:00",
+  "generated_at": "2026-12-18T21:55:37.603065+00:00",
   "source_count": 11,
-  "opportunities": []
+  "opportunities": [
+    {
+      "id": "auto-c6f483c4a3c97cefe360",
+      "title": "ENAPP realiza 20 concursos públicos desde 2020 e integra 3.692 novos funcionários na Administração Pública",
+      "public_summary": "3.692 Cidadãos ingressaram na Administração Pública através de 20 concursos públicos realizados pela Escola Nacional de Administração e Políticas Públicas por via da Entidade Recrutadora Única (ERU), desde a sua institucionalização, em 2020, por iniciativa do Presidente da República, João Lourenço. Os dados foram avançados pela Presidente do Conselho de Admi",
+      "category": "public_competition",
+      "sector": "",
+      "province": "Angola",
+      "municipality": "",
+      "vacancies": null,
+      "application_deadline": null,
+      "published_at": null,
+      "source_name": "ENAPP — Escola Nacional de Administração e Políticas Públicas",
+      "source_url": "https://enapp.gov.ao/enapp-realiza-20-concursos-publicos-desde-2020-e-integra-3-692-novos-funcionarios-na-administracao-publica.htm",
+      "application_url": "https://enapp.gov.ao/enapp-realiza-20-concursos-publicos-desde-2020-e-integra-3-692-novos-funcionarios-na-administracao-publica.htm",
+      "organization": {
+        "name": "ENAPP — Escola Nacional de Administração e Políticas Públicas",
+        "official_website": "https://enapp.gov.ao"
+      },
+      "source_id": "enapp",
+      "collection_method": "automatic",
+      "verification_status": "verified"
+    },
+    {
+      "id": "auto-1871b4f559a1c9e92488",
+      "title": "Comunicado sobre a publicação da lista de classificação provisória do teste psicotécnico, CP – INCA",
+      "public_summary": "Clique aqui para aceder a lista de classificação provisória do teste psicotécnico do concurso publico de ingresso externo ao Instituto Nacional do Café. Fonte: DTI.",
+      "category": "public_competition",
+      "sector": "",
+      "province": "Angola",
+      "municipality": "",
+      "vacancies": null,
+      "application_deadline": null,
+      "published_at": null,
+      "source_name": "ENAPP — Escola Nacional de Administração e Políticas Públicas",
+      "source_url": "https://enapp.gov.ao/comunicado-sobre-a-publicacao-da-lista-de-classificacao-provisoria-do-teste-psicotecnico-cp-inca.htm",
+      "application_url": "https://enapp.gov.ao/comunicado-sobre-a-publicacao-da-lista-de-classificacao-provisoria-do-teste-psicotecnico-cp-inca.htm",
+      "organization": {
+        "name": "ENAPP — Escola Nacional de Administração e Políticas Públicas",
+        "official_website": "https://enapp.gov.ao"
+      },
+      "source_id": "enapp",
+      "collection_method": "automatic",
+      "verification_status": "verified"
+    },
+    {
+      "id": "auto-06d7873709b06ef0231b",
+      "title": "Abertura de concurso Público de Ingresso Externo para o Ministério da Saúde",
+      "public_summary": "Abertura de concurso Público de Ingresso Externo para o Ministério da Saúde",
+      "category": "public_competition",
+      "sector": "",
+      "province": "Angola",
+      "municipality": "",
+      "vacancies": null,
+      "application_deadline": null,
+      "published_at": null,
+      "source_name": "ENAPP — Escola Nacional de Administração e Políticas Públicas",
+      "source_url": "https://enapp.gov.ao/abertura-de-concurso-publico-de-ingresso-externo-para-o-ministerio-da-saude.htm",
+      "application_url": "https://enapp.gov.ao/abertura-de-concurso-publico-de-ingresso-externo-para-o-ministerio-da-saude.htm",
+      "organization": {
+        "name": "ENAPP — Escola Nacional de Administração e Políticas Públicas",
+        "official_website": "https://enapp.gov.ao"
+      },
+      "source_id": "enapp",
+      "collection_method": "automatic",
+      "verification_status": "verified"
+    }
+  ]
 }
