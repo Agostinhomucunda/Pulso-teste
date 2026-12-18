@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:00:38.379519+00:00",
+  "generated_at": "2026-12-18T12:38:19.139160+00:00",
   "items": [
     {
       "id": "auto-a7ec7ae73fc6679942b1",
@@ -25,6 +25,16 @@
     }
   ],
   "errors": [
+    {
+      "source_id": "enapp",
+      "url": "https://enapp.gov.ao/publico",
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+    },
+    {
+      "source_id": "enapp",
+      "url": "https://enapp.gov.ao/feed",
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+    },
     {
       "source_id": "angop",
       "url": "https://angop.ao/noticias/sociedade/",
