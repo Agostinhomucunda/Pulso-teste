@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:55:37.603065+00:00",
+  "generated_at": "2026-12-19T05:04:13.983631+00:00",
   "items": [
     {
       "id": "auto-efbf73f69aa6ed20c59d",
@@ -39,6 +39,11 @@
       "source_id": "angop",
       "url": "https://angop.ao/sitemap.xml/",
       "error": "[Errno 104] Connection reset by peer"
+    },
+    {
+      "source_id": "jornal-de-angola",
+      "url": "https://jornaldeangola.ao/pesquisar/?q=concurso%20p%C3%BAblico",
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     {
       "source_id": "us-embassy-luanda",
