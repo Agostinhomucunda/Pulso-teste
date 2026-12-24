@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:58:40.040667+00:00",
+  "generated_at": "2026-12-24T13:45:57.415040+00:00",
   "items": [
     {
       "id": "auto-dd7c6efcde79c1c4a548",
@@ -61,6 +61,11 @@
       "source_id": "angop",
       "url": "https://angop.ao/sitemap.xml/",
       "error": "[Errno 104] Connection reset by peer"
+    },
+    {
+      "source_id": "verangola-empregos",
+      "url": "https://empregos.verangola.net/search/relation,HIRE",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source_id": "us-embassy-luanda",
