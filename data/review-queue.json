@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:16:29.604222+00:00",
+  "generated_at": "2026-12-28T16:42:48.702717+00:00",
   "items": [
     {
       "id": "auto-dd7c6efcde79c1c4a548",
@@ -63,11 +63,6 @@
       "error": "[Errno 104] Connection reset by peer"
     },
     {
-      "source_id": "jornal-de-angola",
-      "url": "https://jornaldeangola.ao/pesquisar/?q=emprego",
-      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
-    },
-    {
       "source_id": "us-embassy-luanda",
       "url": "https://ao.usembassy.gov/pt/job-opportunities-pt/",
       "error": "HTTP Error 403: Forbidden"
@@ -81,16 +76,6 @@
       "source_id": "us-embassy-luanda",
       "url": "https://ao.usembassy.gov/feed/",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source_id": "german-embassy-luanda",
-      "url": "https://luanda.diplo.de/ao-pt/ueber-uns/jobs",
-      "error": "HTTP Error 400: Bad Request"
-    },
-    {
-      "source_id": "german-embassy-luanda",
-      "url": "https://luanda.diplo.de/ao-pt/ueber-uns/seite-stellenangebote-877978",
-      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
