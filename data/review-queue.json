@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:45:42.773341+00:00",
+  "generated_at": "2027-01-01T19:48:11.697264+00:00",
   "items": [
     {
       "id": "auto-dd7c6efcde79c1c4a548",
@@ -63,6 +63,11 @@
       "error": "[Errno 104] Connection reset by peer"
     },
     {
+      "source_id": "jornal-de-angola",
+      "url": "https://jornaldeangola.ao/pesquisar/?q=emprego",
+      "error": "The read operation timed out"
+    },
+    {
       "source_id": "us-embassy-luanda",
       "url": "https://ao.usembassy.gov/pt/job-opportunities-pt/",
       "error": "HTTP Error 403: Forbidden"
@@ -76,6 +81,11 @@
       "source_id": "us-embassy-luanda",
       "url": "https://ao.usembassy.gov/feed/",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source_id": "german-embassy-luanda",
+      "url": "https://luanda.diplo.de/ao-pt/ueber-uns/seite-stellenangebote-877978",
+      "error": "The read operation timed out"
     }
   ]
 }
